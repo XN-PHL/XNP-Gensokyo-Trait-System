@@ -1,6 +1,6 @@
 # XNP 2.3.0.21 Test/Stable cooldown split
 
-Version: `2.3.0.21`  
+Version: `2.3.0.21`
 Build marker: `XNP_V2_2321_TEST_INSTANT_STABLE_NORMAL_COOLDOWN_SPLIT_P`
 
 This release publishes two local channels with identical cooldown business logic and identical Sandbox keys/ranges. Only the three channel defaults differ:

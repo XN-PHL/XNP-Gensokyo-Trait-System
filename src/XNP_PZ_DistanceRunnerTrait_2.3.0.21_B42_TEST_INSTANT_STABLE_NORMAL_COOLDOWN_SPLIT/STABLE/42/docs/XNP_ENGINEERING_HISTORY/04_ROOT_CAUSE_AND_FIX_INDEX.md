@@ -14,4 +14,3 @@
 | 状态/UI/音效所有权分裂 | 黄色只响音效、白色被覆盖 | 单一状态所有者，提交与回读后播放音效 | `XNP_DR_MasterEffectState.lua` |
 | 旧死亡对象拥有玩家槽 | 新角色重绑阻断 | tombstone 前任加三帧受控槽确认 | `XNP_DR_Bootstrap.lua` |
 | 制作步骤非原子化 | P 点情绪重复或失败后残留 | 物品确认后写成本与情绪，失败完整回滚，完成回调幂等 | `XNP_DR_RedGuardianMark.lua` |
-

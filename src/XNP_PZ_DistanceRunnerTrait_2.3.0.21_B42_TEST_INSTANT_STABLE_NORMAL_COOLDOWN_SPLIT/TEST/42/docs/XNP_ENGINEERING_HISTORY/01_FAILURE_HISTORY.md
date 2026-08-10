@@ -217,4 +217,3 @@
 - **验证状态**：七组离线业务用例、CN/EN 文案、Schema 和 Workshop 镜像全部通过。
 - **剩余风险**：真实 UI 呈现和多人权威未由离线测试证明。
 - **关联文件**：`XNP_DR_RedGuardianMark.lua`、`XNP_DR_RedGuardianCraftAction.lua`
-
