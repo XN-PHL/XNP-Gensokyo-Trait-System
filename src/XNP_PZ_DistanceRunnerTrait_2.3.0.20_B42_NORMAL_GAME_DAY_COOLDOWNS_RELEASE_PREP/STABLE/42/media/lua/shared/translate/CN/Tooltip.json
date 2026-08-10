@@ -1,0 +1,6 @@
+{
+    "Tooltip_XNPPurpleLifeStockRecorder":  "旧版兼容物品：仅用于一次性迁移，不再自动发放。",
+    "Tooltip_XNPPurpleLifeStockBackup":  "右键选择“使用残机备份”，或左键双击使用。成功后才消耗；失败保留。",
+    "Tooltip_XNPYellowAltCrowdBreakout":  "按下实际跑步键时，仅在强控制或至少三只僵尸形成危险围困时温和震开附近僵尸。不会造成伤害或撤销已发生伤害。",
+    "Tooltip_XNPDeveloperTestTools":  "测试版专用且默认关闭。只生成带 XNP 所有权标记的损坏测试物品，清理动作不会删除普通物品。"
+}
