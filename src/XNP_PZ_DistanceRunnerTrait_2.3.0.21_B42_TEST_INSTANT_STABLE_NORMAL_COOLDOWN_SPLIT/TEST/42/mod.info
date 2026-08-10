@@ -1,0 +1,10 @@
+name=[v2.3.0.21 Test] XNP Gensokyo Trait System V2 B42.20
+id=XNP_PZ_DistanceRunnerTrait_Test
+incompatible=XNP_PZ_DistanceRunnerTrait
+description=Project Zomboid Build 42.20 test 2.3.0.21: normal game-day cooldown release preparation. Do not enable with stable.
+poster=poster.png
+version=2.3.0.21
+modversion=2.3.0.21
+versionMin=42.20
+versionMax=42.20
+author=XN-PHL
