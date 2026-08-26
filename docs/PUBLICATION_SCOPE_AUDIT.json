@@ -1,14 +1,15 @@
 {
-  "source_file_count": 114,
-  "history_file_count": 122,
+  "schema": "xnp-publication-scope/v2",
+  "release_version": "2.3.0.30",
+  "psc_compat_version": "0.1.1",
+  "published_source_file_count": 609,
+  "published_lua_file_count": 323,
   "absolute_private_path_leak_count": 0,
-  "email_leak_count": 0,
-  "steam_login_file_reference_count": 0,
+  "credential_leak_count": 0,
   "raw_console_file_count": 0,
-  "binary_asset_count": 0,
-  "removed_console_like_history_files": [
-    "history/development-evidence/versions/0.5.60.6.4/console_34_XNP_ONLY.txt",
-    "history/development-evidence/versions/0.5.60.6.7/console_36_XNP_ONLY.txt",
-    "history/development-evidence/versions/0.5.60.6.8/console_37_XNP_SANITIZED.txt"
-  ]
+  "save_file_count": 0,
+  "test_harness_file_count": 0,
+  "third_party_asset_count": 0,
+  "release_status": "PASS_WITH_ADVISORIES",
+  "blocker": "NONE"
 }

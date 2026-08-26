@@ -1,17 +1,19 @@
-# Current Test Version
+# Current Release Channels
 
-`	ext
-CHANNEL=V2_TEST
-TEST_VERSION=2.3.0-test.1
-INTERNAL_VERSION=2.3.0-test.1-multi-record-inheritance-a
-BUILD_MARKER=XNP_V2_230_TEST1_MULTI_RECORD_INHERITANCE_A
-GAME_BUILD_TARGET=42.20.0
-MOD_ID=XNP_PZ_DistanceRunnerTrait_Test
-TEST_WORKSHOP_ID=3762431102
-STABLE_VERSION=2.2.0
-STABLE_CHAIN_UPDATED=false
-SOURCE_IS_STABLE=false
-OVERALL_STATUS=PARTIAL
-` 
+```text
+RELEASE_VERSION=2.3.0.30
+TEST_VERSION=2.3.0.30
+STABLE_VERSION=2.3.0.30
+PSC_COMPAT_VERSION=0.1.1
+BUILD_MARKER=XNP_V2_2330_PURPLE_STABLE_5DAY_CHANNEL_AUTHORITY_REPAIR_Z
+GAME_BUILD_TARGET=42.20
+TEST_MOD_ID=XNP_PZ_DistanceRunnerTrait_Test
+STABLE_MOD_ID=XNP_PZ_DistanceRunnerTrait
+PSC_MOD_ID=XNP_PZ_ProjectSummerCar_B42_Compat
+CHANNELS_MUTUALLY_EXCLUSIVE=true
+R30_STATUS=R30_EVIDENCE_CLOSURE_PASS
+RELEASE_STATUS=PASS_WITH_ADVISORIES
+BLOCKER=NONE
+```
 
-Static checks pass. Kahlua parser execution, real-game verification, multiplayer verification, and Workshop upload remain pending.
+Kahlua syntax passed for all 323 published Lua files. The R30 user-driven long-drive observation remains pending and is not represented as completed.

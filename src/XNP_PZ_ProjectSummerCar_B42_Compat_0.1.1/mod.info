@@ -1,0 +1,9 @@
+name=XNP Project Summer Car B42.20 VirtualVehicle Compat
+id=XNP_PZ_ProjectSummerCar_B42_Compat
+require=ProjectSummerCar
+description=Minimal post-load capability adapter for Project Summer Car Battery and GasTank callbacks on B42.20 VirtualVehicle owners.
+version=0.1.1
+modversion=0.1.1
+versionMin=42.20
+versionMax=42.20
+author=XN-PHL

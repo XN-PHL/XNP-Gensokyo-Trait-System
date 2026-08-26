@@ -1,0 +1,50 @@
+{
+  "schema": "PSC011_STATIC_SCAN_V1",
+  "status": "PASS",
+  "file_count": 33,
+  "lua_file_count": 6,
+  "lua_total_lines": 1744.0,
+  "document_file_count": 18,
+  "powershell_file_count": 3,
+  "powershell_parse_error_count": 0,
+  "empty_file_count": 0,
+  "utf8_bom_file_count": 0,
+  "null_byte_file_count": 0,
+  "production_getVehicleEngine_count": 0,
+  "production_direct_colon_getPower_count": 0,
+  "production_runtime_absolute_path_count": 0,
+  "identity_010_marker_count": 0,
+  "identity_011_marker_count": 7,
+  "third_party_asset_file_count": 0,
+  "extension_counts": [
+    {
+      "extension": ".info",
+      "count": 4
+    },
+    {
+      "extension": ".java",
+      "count": 2
+    },
+    {
+      "extension": ".json",
+      "count": 2
+    },
+    {
+      "extension": ".lua",
+      "count": 6
+    },
+    {
+      "extension": ".md",
+      "count": 12
+    },
+    {
+      "extension": ".ps1",
+      "count": 3
+    },
+    {
+      "extension": ".txt",
+      "count": 4
+    }
+  ],
+  "errors": []
+}

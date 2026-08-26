@@ -1,0 +1,10 @@
+name=B [v2.3.0.30 Test] XNP Gensokyo Trait System V2 B42.20
+id=XNP_PZ_DistanceRunnerTrait_Test
+incompatible=XNP_PZ_DistanceRunnerTrait
+description=Project Zomboid Build 42.20 test 2.3.0.30: channel-authoritative Purple cooldown, 5 real-second test mode, and Stable 5 game-day migration repair. Do not enable with stable.
+poster=poster.png
+version=2.3.0.30
+modversion=2.3.0.30
+versionMin=42.20
+versionMax=42.20
+author=XN-PHL
