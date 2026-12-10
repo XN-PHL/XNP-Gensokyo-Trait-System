@@ -1,4 +1,18 @@
-# XNP Gensokyo Trait System
+# XNP 幻想乡特质系统
+
+《僵尸毁灭工程》Build **42.20** · 模组 **2.3.0.30**
+
+**[下载 v2.3.0.30 源码包（ZIP）](https://github.com/XN-PHL/XNP-Gensokyo-Trait-System/releases/download/v2.3.0.30/XNP_PZ_2.3.0.30_FINAL_SOURCE_RELEASE_20260826.zip)** · [版本说明与校验文件](https://github.com/XN-PHL/XNP-Gensokyo-Trait-System/releases/tag/v2.3.0.30)
+
+解压后打开 `SOURCE/`，按用途选一个通道。**稳定版和测试版只能启用一个。**
+
+- **日常游玩**选 `XNP_Stable_2.3.0.30`。
+- **参与测试**选 `XNP_Test_2.3.0.30`。
+- **使用 Project Summer Car** 时，先启用该依赖，再启用 `PSC_Compat_0.1.1`。[兼容模块启用顺序](src/XNP_PZ_ProjectSummerCar_B42_Compat_0.1.1/INSTALL_ORDER.md)
+
+稳定版已完成五日运行测试。玩家长途驾驶观察仍待完成。[已知事项](docs/2.3.0.30/RELEASE_ADVISORIES.md)
+
+## XNP Gensokyo Trait System
 
 Current release: `2.3.0.30` for Project Zomboid Build `42.20`.
 
